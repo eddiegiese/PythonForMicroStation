@@ -2411,6 +2411,7 @@ class ItemTypePainterDialog(QtWidgets.QDialog):
 
         self.setWindowTitle(SCRIPT_TITLE)
         self.setWindowFlag(QtCore.Qt.WindowContextHelpButtonHint, False)
+        self.setWindowFlag(QtCore.Qt.WindowStaysOnTopHint, True)
         self.setMinimumSize(630, 500)
         self.resize(680, 620)
 
