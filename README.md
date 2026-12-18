@@ -17,14 +17,18 @@ The tool allows the user to select a "source" element from which to inherit Item
 
 ![Item Type Painter Example Workflow](./assets/Demo_ItemTypePainter.gif)
 
+#### v024 patch (2026-12-18)
+1. Change dialog to always on top
+
+#### v024 Updates (2026-11-23)
+1. Rebuild with PyQt5 for improved clarity of Item Type selection
+2. UX/UI changes
+
 #### v023 Updates (2026-11-19)
 1. UX/UI changes
 2. Dialog persists after target assignment
 3. Item Types can be selectively applied to targets
 
-#### v024 Updates (2026-11-23)
-1. Rebuild with PyQt5 for improved clarity of Item Type selection
-2. UX/UI changes
 
 ## AI Skill: microstation-python-expert
 This skill for Claude, ChatGPT, etc. provides deep instructions for development and handling of Python for MicroStation when vibe-coding. Key highlights include:
